@@ -1,0 +1,22 @@
+[
+    {
+        "name":"Aditya",
+        "Age":20,
+        "City":"Agra"
+    },
+    {
+        "name":"Dev",
+        "Age":21,
+        "City":"Rhautak"
+    },
+    {
+        "name":"Divyansh",
+        "Age":21,
+        "City":"Bijnor"
+    },
+    {
+        "name":"Gaurav",
+        "Age":22,
+        "City":"Ghaziabad"
+    }
+]
